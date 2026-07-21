@@ -1,0 +1,33 @@
+<svg width="1600" height="240" viewBox="0 0 1600 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footerBg" x1="0" y1="0" x2="1600" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#040816"/>
+      <stop offset="0.5" stop-color="#091528"/>
+      <stop offset="1" stop-color="#071E33"/>
+    </linearGradient>
+    <linearGradient id="footerWave" x1="160" y1="40" x2="1460" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00E5FF" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#8A5CFF" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.5"/>
+    </linearGradient>
+    <filter id="footerBlur" x="0" y="0" width="1600" height="240" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="240" rx="28" fill="url(#footerBg)"/>
+  <path d="M0 170C160 120 320 210 480 162C640 114 800 80 960 126C1120 172 1280 210 1600 118V240H0V170Z" fill="#00E5FF" fill-opacity="0.08"/>
+  <path d="M0 154C174 108 314 194 496 152C678 110 818 60 980 116C1142 172 1290 210 1600 102" stroke="url(#footerWave)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M0 178C188 134 318 198 492 170C666 142 804 92 968 130C1132 168 1292 210 1600 126" stroke="#8A5CFF" stroke-opacity="0.42" stroke-width="2" stroke-linecap="round" filter="url(#footerBlur)">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 178C188 134 318 198 492 170C666 142 804 92 968 130C1132 168 1292 210 1600 126;M0 166C180 120 338 204 498 160C658 116 812 74 970 118C1128 162 1288 214 1600 116;M0 178C188 134 318 198 492 170C666 142 804 92 968 130C1132 168 1292 210 1600 126"/>
+  </path>
+  <g opacity="0.92">
+    <text x="88" y="92" fill="#FFFFFF" font-family="Orbitron, Segoe UI, sans-serif" font-size="34" font-weight="700" letter-spacing="4">MISSION COMPLETE</text>
+    <text x="88" y="132" fill="#BFEFFF" font-family="JetBrains Mono, Consolas, monospace" font-size="18" letter-spacing="2.5">CODE. LEARN. BUILD. REPEAT.</text>
+  </g>
+  <g transform="translate(1170 58)">
+    <rect x="0" y="0" width="320" height="116" rx="22" fill="#081225" fill-opacity="0.72" stroke="#00E5FF" stroke-opacity="0.22"/>
+    <text x="26" y="36" fill="#00E5FF" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700">SYSTEM</text>
+    <text x="26" y="62" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="19" font-weight="700">READY FOR NEXT BUILD</text>
+    <text x="26" y="88" fill="#8A5CFF" font-family="JetBrains Mono, monospace" font-size="14" letter-spacing="1.8">PROFILE NODE STABLE</text>
+  </g>
+</svg>

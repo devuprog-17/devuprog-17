@@ -1,0 +1,69 @@
+<svg width="1600" height="560" viewBox="0 0 1600 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="111" y1="37" x2="1495" y2="531" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#050816"/>
+      <stop offset="0.55" stop-color="#071B31"/>
+      <stop offset="1" stop-color="#0B2A44"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="265" y1="94" x2="1356" y2="466" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00E5FF" stop-opacity="0.22"/>
+      <stop offset="0.5" stop-color="#8A5CFF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="textGlow" x1="503" y1="198" x2="1096" y2="391" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#BFEFFF"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#8A5CFF" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+    <filter id="blur1" x="0" y="0" width="1600" height="560" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="shadow" x="0" y="0" width="1600" height="560" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000000" flood-opacity="0.48"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="560" rx="34" fill="url(#bg)"/>
+  <rect width="1600" height="560" rx="34" fill="url(#grid)"/>
+  <circle cx="260" cy="130" r="170" fill="#00E5FF" fill-opacity="0.16" filter="url(#blur1)">
+    <animate attributeName="r" values="160;182;160" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1350" cy="100" r="190" fill="#8A5CFF" fill-opacity="0.18" filter="url(#blur1)">
+    <animate attributeName="cy" values="100;112;100" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M0 398C270 302 456 382 684 334C921 284 1091 166 1600 242V560H0V398Z" fill="url(#glow)"/>
+  <g filter="url(#shadow)">
+    <rect x="132" y="84" width="1336" height="392" rx="28" fill="#07111F" fill-opacity="0.58" stroke="#94F0FF" stroke-opacity="0.22"/>
+    <rect x="156" y="108" width="1288" height="344" rx="22" fill="#081225" fill-opacity="0.72" stroke="#8A5CFF" stroke-opacity="0.14"/>
+  </g>
+  <g opacity="0.9">
+    <rect x="184" y="144" width="168" height="8" rx="4" fill="#00E5FF"/>
+    <rect x="184" y="164" width="122" height="6" rx="3" fill="#BFEFFF" fill-opacity="0.72"/>
+    <rect x="184" y="178" width="82" height="6" rx="3" fill="#8A5CFF" fill-opacity="0.92"/>
+    <path d="M194 246H416" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="2"/>
+    <path d="M194 268H384" stroke="#8A5CFF" stroke-opacity="0.28" stroke-width="2"/>
+    <path d="M194 290H354" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="2"/>
+  </g>
+  <g transform="translate(1010 138)">
+    <circle cx="160" cy="112" r="112" fill="#081826" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="2"/>
+    <circle cx="160" cy="112" r="84" fill="none" stroke="#8A5CFF" stroke-opacity="0.42" stroke-width="2" stroke-dasharray="8 8"/>
+    <circle cx="160" cy="112" r="54" fill="none" stroke="#BFEFFF" stroke-opacity="0.36" stroke-width="2"/>
+    <path d="M160 14V210M62 112H258" stroke="#00E5FF" stroke-opacity="0.18" stroke-width="2"/>
+    <path d="M160 0L190 72L268 92L198 128L186 208L160 156L114 214L122 132L52 92L130 72L160 0Z" fill="#00E5FF" fill-opacity="0.14" stroke="#00E5FF" stroke-opacity="0.38"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 160 112" to="360 160 112" dur="24s" repeatCount="indefinite"/>
+  </g>
+  <g transform="translate(520 150)">
+    <text x="0" y="0" fill="url(#textGlow)" font-family="Orbitron, Segoe UI, sans-serif" font-size="52" font-weight="700" letter-spacing="4">DEVARAJ PUJAR</text>
+    <text x="2" y="58" fill="#00E5FF" fill-opacity="0.96" font-family="JetBrains Mono, Consolas, monospace" font-size="22" font-weight="700" letter-spacing="6">JAVA FULL STACK DEVELOPER</text>
+    <text x="2" y="112" fill="#CFE7FF" fill-opacity="0.84" font-family="Inter, Segoe UI, sans-serif" font-size="18" letter-spacing="1.8">Spring Boot • REST APIs • Android • AI / ML • MySQL</text>
+    <text x="2" y="148" fill="#8A5CFF" fill-opacity="0.72" font-family="JetBrains Mono, monospace" font-size="16" letter-spacing="3.5">J.A.R.V.I.S CONSOLE ONLINE</text>
+  </g>
+  <g transform="translate(520 358)">
+    <rect x="0" y="0" width="534" height="18" rx="9" fill="#03101E" stroke="#00E5FF" stroke-opacity="0.26"/>
+    <rect x="0" y="0" width="418" height="18" rx="9" fill="url(#glow)">
+      <animate attributeName="width" values="346;472;346" dur="4.8s" repeatCount="indefinite"/>
+    </rect>
+    <text x="0" y="48" fill="#BFEFFF" fill-opacity="0.82" font-family="JetBrains Mono, monospace" font-size="15" letter-spacing="2.4">LOADING PROFILE EXPERIENCE // PREMIUM DASHBOARD ACTIVE // RECRUITER MODE READY</text>
+  </g>
+</svg>

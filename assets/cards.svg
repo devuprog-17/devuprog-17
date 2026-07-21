@@ -1,0 +1,51 @@
+<svg width="1400" height="540" viewBox="0 0 1400 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardsBg" x1="0" y1="0" x2="1400" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#050816"/>
+      <stop offset="0.5" stop-color="#07192D"/>
+      <stop offset="1" stop-color="#0D2742"/>
+    </linearGradient>
+    <linearGradient id="cardGlow" x1="180" y1="110" x2="1220" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00E5FF" stop-opacity="0.16"/>
+      <stop offset="0.5" stop-color="#8A5CFF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="540" rx="30" fill="url(#cardsBg)"/>
+  <rect width="1400" height="540" rx="30" fill="url(#cardGlow)"/>
+  <g opacity="0.95">
+    <rect x="80" y="76" width="384" height="388" rx="26" fill="#091525" fill-opacity="0.88" stroke="#00E5FF" stroke-opacity="0.2"/>
+    <rect x="508" y="76" width="384" height="388" rx="26" fill="#091525" fill-opacity="0.88" stroke="#8A5CFF" stroke-opacity="0.2"/>
+    <rect x="936" y="76" width="384" height="388" rx="26" fill="#091525" fill-opacity="0.88" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  </g>
+  <g font-family="Orbitron, Segoe UI, sans-serif">
+    <text x="116" y="130" fill="#FFFFFF" font-size="28" font-weight="700">LIBRARY SYSTEM</text>
+    <text x="544" y="130" fill="#FFFFFF" font-size="28" font-weight="700">PETCLINIC</text>
+    <text x="972" y="130" fill="#FFFFFF" font-size="28" font-weight="700">KARUNADA VANYA</text>
+  </g>
+  <g font-family="JetBrains Mono, Consolas, monospace" font-size="16" letter-spacing="1.7">
+    <text x="116" y="178" fill="#00E5FF">Spring Boot + MySQL</text>
+    <text x="116" y="214" fill="#CFE7FF">CRUD // AUTH // ISSUE // RETURN</text>
+    <text x="116" y="272" fill="#8A5CFF">Enterprise-ready backend flow</text>
+
+    <text x="544" y="178" fill="#8A5CFF">Spring MVC + JPA</text>
+    <text x="544" y="214" fill="#CFE7FF">Learning project with layered design</text>
+    <text x="544" y="272" fill="#00E5FF">Domain modeling and clean MVC patterns</text>
+
+    <text x="972" y="178" fill="#00E5FF">Android + Firebase + Gemini</text>
+    <text x="972" y="214" fill="#CFE7FF">Realtime sync and AI-enhanced UX</text>
+    <text x="972" y="272" fill="#8A5CFF">Mobile-first product thinking</text>
+  </g>
+  <g>
+    <rect x="116" y="320" width="300" height="18" rx="9" fill="#03101E"/>
+    <rect x="116" y="320" width="232" height="18" rx="9" fill="#00E5FF" fill-opacity="0.28"/>
+    <rect x="544" y="320" width="300" height="18" rx="9" fill="#03101E"/>
+    <rect x="544" y="320" width="180" height="18" rx="9" fill="#8A5CFF" fill-opacity="0.28"/>
+    <rect x="972" y="320" width="300" height="18" rx="9" fill="#03101E"/>
+    <rect x="972" y="320" width="258" height="18" rx="9" fill="#FFFFFF" fill-opacity="0.12"/>
+  </g>
+  <text x="116" y="382" fill="#BFEFFF" font-family="JetBrains Mono, Consolas, monospace" font-size="14" letter-spacing="2.1">CARD // 01</text>
+  <text x="544" y="382" fill="#BFEFFF" font-family="JetBrains Mono, Consolas, monospace" font-size="14" letter-spacing="2.1">CARD // 02</text>
+  <text x="972" y="382" fill="#BFEFFF" font-family="JetBrains Mono, Consolas, monospace" font-size="14" letter-spacing="2.1">CARD // 03</text>
+  <text x="598" y="484" fill="#00E5FF" font-family="JetBrains Mono, Consolas, monospace" font-size="18" letter-spacing="2.6">FOURTH PROJECT: CRIME PREDICTION USING MACHINE LEARNING</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dashBg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#040816"/>
+      <stop offset="0.5" stop-color="#07182C"/>
+      <stop offset="1" stop-color="#0C2640"/>
+    </linearGradient>
+    <linearGradient id="dashGlow" x1="148" y1="130" x2="1050" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00E5FF" stop-opacity="0.18"/>
+      <stop offset="0.45" stop-color="#8A5CFF" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.08"/>
+    </linearGradient>
+    <filter id="dashShadow" x="0" y="0" width="1200" height="720" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="20" stdDeviation="26" flood-color="#000000" flood-opacity="0.44"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="720" rx="28" fill="url(#dashBg)"/>
+  <rect width="1200" height="720" rx="28" fill="url(#dashGlow)"/>
+  <g filter="url(#dashShadow)">
+    <rect x="34" y="34" width="1132" height="652" rx="24" fill="#08111D" fill-opacity="0.86" stroke="#94F0FF" stroke-opacity="0.2"/>
+  </g>
+  <g opacity="0.4" stroke="#8A5CFF">
+    <path d="M84 116H1116" stroke-opacity="0.2"/>
+    <path d="M84 208H1116" stroke-opacity="0.15"/>
+    <path d="M84 300H1116" stroke-opacity="0.15"/>
+    <path d="M84 392H1116" stroke-opacity="0.15"/>
+    <path d="M84 484H1116" stroke-opacity="0.15"/>
+    <path d="M84 576H1116" stroke-opacity="0.15"/>
+  </g>
+  <text x="84" y="92" fill="#FFFFFF" font-family="Orbitron, Segoe UI, sans-serif" font-size="26" font-weight="700" letter-spacing="3">DEVELOPER STATUS PANEL</text>
+  <text x="84" y="122" fill="#00E5FF" font-family="JetBrains Mono, Consolas, monospace" font-size="14" letter-spacing="2.8">CONSOLE // ACTIVE // PREMIUM INTERFACE</text>
+  <g transform="translate(80 164)">
+    <rect x="0" y="0" width="290" height="214" rx="22" fill="#09182B" fill-opacity="0.78" stroke="#00E5FF" stroke-opacity="0.25"/>
+    <text x="24" y="36" fill="#BFEFFF" font-family="JetBrains Mono, Consolas, monospace" font-size="15" letter-spacing="2">CORE SIGNAL</text>
+    <circle cx="145" cy="116" r="64" fill="#08131E" stroke="#00E5FF" stroke-opacity="0.34" stroke-width="2"/>
+    <circle cx="145" cy="116" r="40" fill="none" stroke="#8A5CFF" stroke-opacity="0.42" stroke-dasharray="7 7" stroke-width="2"/>
+    <circle cx="145" cy="116" r="18" fill="#00E5FF" fill-opacity="0.88"/>
+    <path d="M145 52V180M81 116H209" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  </g>
+  <g transform="translate(406 164)">
+    <rect x="0" y="0" width="356" height="214" rx="22" fill="#09182B" fill-opacity="0.78" stroke="#8A5CFF" stroke-opacity="0.25"/>
+    <text x="24" y="36" fill="#BFEFFF" font-family="JetBrains Mono, Consolas, monospace" font-size="15" letter-spacing="2">WORKLOAD METER</text>
+    <g font-family="JetBrains Mono, Consolas, monospace" font-size="14">
+      <text x="24" y="82" fill="#CFE7FF">Spring Boot</text>
+      <rect x="132" y="70" width="190" height="14" rx="7" fill="#03101E" stroke="#00E5FF" stroke-opacity="0.16"/>
+      <rect x="132" y="70" width="168" height="14" rx="7" fill="#00E5FF" fill-opacity="0.26"/>
+      <text x="24" y="124" fill="#CFE7FF">Android</text>
+      <rect x="132" y="112" width="190" height="14" rx="7" fill="#03101E" stroke="#8A5CFF" stroke-opacity="0.16"/>
+      <rect x="132" y="112" width="128" height="14" rx="7" fill="#8A5CFF" fill-opacity="0.30"/>
+      <text x="24" y="166" fill="#CFE7FF">AI / ML</text>
+      <rect x="132" y="154" width="190" height="14" rx="7" fill="#03101E" stroke="#FFFFFF" stroke-opacity="0.14"/>
+      <rect x="132" y="154" width="120" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.14"/>
+    </g>
+  </g>
+  <g transform="translate(798 164)">
+    <rect x="0" y="0" width="322" height="214" rx="22" fill="#09182B" fill-opacity="0.78" stroke="#00E5FF" stroke-opacity="0.22"/>
+    <text x="24" y="36" fill="#BFEFFF" font-family="JetBrains Mono, Consolas, monospace" font-size="15" letter-spacing="2">STATUS OUTPUT</text>
+    <text x="24" y="78" fill="#00E5FF" font-family="JetBrains Mono, Consolas, monospace" font-size="16" letter-spacing="1.8">LATENCY : LOW</text>
+    <text x="24" y="112" fill="#8A5CFF" font-family="JetBrains Mono, Consolas, monospace" font-size="16" letter-spacing="1.8">STABILITY : HIGH</text>
+    <text x="24" y="146" fill="#FFFFFF" font-family="JetBrains Mono, Consolas, monospace" font-size="16" letter-spacing="1.8">AESTHETIC : PREMIUM</text>
+    <text x="24" y="180" fill="#BFEFFF" font-family="JetBrains Mono, Consolas, monospace" font-size="16" letter-spacing="1.8">RECRUITER IMPACT : MAX</text>
+  </g>
+  <g transform="translate(80 418)">
+    <rect x="0" y="0" width="1040" height="198" rx="22" fill="#09182B" fill-opacity="0.72" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="24" y="36" fill="#BFEFFF" font-family="JetBrains Mono, Consolas, monospace" font-size="15" letter-spacing="2">NEURAL MAP</text>
+    <circle cx="180" cy="118" r="62" fill="#08131E" stroke="#00E5FF" stroke-opacity="0.28" stroke-width="2"/>
+    <circle cx="180" cy="118" r="40" fill="none" stroke="#8A5CFF" stroke-opacity="0.34" stroke-width="2"/>
+    <path d="M180 56L212 116L180 180L148 116L180 56Z" fill="#00E5FF" fill-opacity="0.14" stroke="#00E5FF" stroke-opacity="0.34"/>
+    <path d="M398 64H986M398 106H944M398 148H912" stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="2"/>
+    <text x="398" y="88" fill="#FFFFFF" font-family="JetBrains Mono, Consolas, monospace" font-size="18">Spring MVC  ->  REST  ->  Service  ->  JPA  ->  MySQL</text>
+    <text x="398" y="130" fill="#BFEFFF" font-family="JetBrains Mono, Consolas, monospace" font-size="18">Android  ->  Firebase  ->  Gemini  ->  User Value</text>
+    <text x="398" y="172" fill="#8A5CFF" font-family="JetBrains Mono, Consolas, monospace" font-size="18">Python  ->  Pandas  ->  Model  ->  Insights</text>
+  </g>
+</svg>

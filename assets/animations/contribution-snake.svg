@@ -1,0 +1,32 @@
+<svg width="1400" height="220" viewBox="0 0 1400 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="snakeGrad" x1="80" y1="110" x2="1320" y2="110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00E5FF"/>
+      <stop offset="0.5" stop-color="#8A5CFF"/>
+      <stop offset="1" stop-color="#00F5FF"/>
+    </linearGradient>
+    <filter id="snakeBlur" x="0" y="0" width="1400" height="220" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <rect width="1400" height="220" rx="28" fill="#06111E"/>
+  <path d="M80 130C190 60 300 170 410 112C520 54 630 158 740 118C850 78 960 86 1070 126C1180 166 1260 92 1320 82" stroke="url(#snakeGrad)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" filter="url(#snakeBlur)" opacity="0.42"/>
+  <path d="M80 130C190 60 300 170 410 112C520 54 630 158 740 118C850 78 960 86 1070 126C1180 166 1260 92 1320 82" stroke="url(#snakeGrad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#08111E" stroke="#00E5FF" stroke-opacity="0.34">
+    <circle cx="80" cy="130" r="14"/>
+    <circle cx="190" cy="82" r="14"/>
+    <circle cx="300" cy="168" r="14"/>
+    <circle cx="410" cy="112" r="14"/>
+    <circle cx="520" cy="64" r="14"/>
+    <circle cx="630" cy="154" r="14"/>
+    <circle cx="740" cy="118" r="14"/>
+    <circle cx="850" cy="78" r="14"/>
+    <circle cx="960" cy="86" r="14"/>
+    <circle cx="1070" cy="126" r="14"/>
+    <circle cx="1180" cy="166" r="14"/>
+    <circle cx="1260" cy="92" r="14"/>
+    <circle cx="1320" cy="82" r="14"/>
+  </g>
+  <text x="80" y="46" fill="#FFFFFF" font-family="Orbitron, Segoe UI, sans-serif" font-size="24" font-weight="700" letter-spacing="3">CONTRIBUTION SNAKE</text>
+  <text x="80" y="180" fill="#BFEFFF" font-family="JetBrains Mono, Consolas, monospace" font-size="15" letter-spacing="2">ACTIVITY FLOW // BUILD RHYTHM // CONSISTENT DELIVERY</text>
+</svg>

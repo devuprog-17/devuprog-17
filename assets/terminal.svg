@@ -1,0 +1,57 @@
+<svg width="1100" height="420" viewBox="0 0 1100 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="1100" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#050816"/>
+      <stop offset="0.5" stop-color="#07192D"/>
+      <stop offset="1" stop-color="#0D2540"/>
+    </linearGradient>
+    <linearGradient id="termGlow" x1="110" y1="74" x2="990" y2="342" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00E5FF" stop-opacity="0.24"/>
+      <stop offset="0.5" stop-color="#8A5CFF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.1"/>
+    </linearGradient>
+    <filter id="termShadow" x="0" y="0" width="1100" height="420" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="1100" height="420" rx="28" fill="url(#termBg)"/>
+  <rect width="1100" height="420" rx="28" fill="url(#termGlow)" opacity="0.6"/>
+  <g filter="url(#termShadow)">
+    <rect x="24" y="24" width="1052" height="372" rx="22" fill="#08111D" fill-opacity="0.84" stroke="#94F0FF" stroke-opacity="0.22"/>
+  </g>
+  <rect x="24" y="24" width="1052" height="44" rx="22" fill="#0B1728" fill-opacity="0.88"/>
+  <circle cx="56" cy="46" r="8" fill="#FF5F56"/>
+  <circle cx="84" cy="46" r="8" fill="#FFBD2E"/>
+  <circle cx="112" cy="46" r="8" fill="#27C93F"/>
+  <text x="148" y="52" fill="#BFEFFF" font-family="JetBrains Mono, Consolas, monospace" font-size="15" letter-spacing="2.2">J.A.R.V.I.S // TERMINAL LOGIN</text>
+  <g font-family="JetBrains Mono, Consolas, monospace" font-size="19" letter-spacing="1.5">
+    <text x="70" y="114" fill="#00E5FF">$ auth --profile devaraj-pujar</text>
+    <text x="70" y="154" fill="#BFEFFF">verifying developer signature...</text>
+    <text x="70" y="194" fill="#8A5CFF">signature accepted</text>
+    <text x="70" y="234" fill="#00F5FF">loading java runtime .................... [ ok ]</text>
+    <text x="70" y="274" fill="#00F5FF">loading spring modules ................... [ ok ]</text>
+    <text x="70" y="314" fill="#00F5FF">loading profile interface ................ [ ok ]</text>
+    <text x="70" y="354" fill="#FFFFFF">welcome back, engineer</text>
+  </g>
+  <g transform="translate(792 112)">
+    <rect x="0" y="0" width="236" height="26" rx="13" fill="#09182B" stroke="#00E5FF" stroke-opacity="0.28"/>
+    <rect x="0" y="0" width="182" height="26" rx="13" fill="#00E5FF" fill-opacity="0.22">
+      <animate attributeName="width" values="116;198;116" dur="4.4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="18" y="19" fill="#CFE7FF" font-family="JetBrains Mono, Consolas, monospace" font-size="13" letter-spacing="2">INITIALIZING</text>
+  </g>
+  <g transform="translate(792 188)">
+    <rect x="0" y="0" width="236" height="26" rx="13" fill="#09182B" stroke="#8A5CFF" stroke-opacity="0.28"/>
+    <rect x="0" y="0" width="138" height="26" rx="13" fill="#8A5CFF" fill-opacity="0.25">
+      <animate attributeName="width" values="82;166;82" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+    <text x="18" y="19" fill="#CFE7FF" font-family="JetBrains Mono, Consolas, monospace" font-size="13" letter-spacing="2">AUTHENTICATED</text>
+  </g>
+  <g transform="translate(792 264)">
+    <rect x="0" y="0" width="236" height="26" rx="13" fill="#09182B" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <rect x="0" y="0" width="204" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.09">
+      <animate attributeName="width" values="126;214;126" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="18" y="19" fill="#CFE7FF" font-family="JetBrains Mono, Consolas, monospace" font-size="13" letter-spacing="2">DASHBOARD READY</text>
+  </g>
+</svg>
